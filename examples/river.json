@@ -1,0 +1,6 @@
+{
+  "board": "Ks8h7d3c2s", "pot": 100, "stack": 300,
+  "oop": "30%", "ip": "30%",
+  "river": {"bet": [50, 100], "raise": [100]},
+  "iterations": 300, "target": 0.3
+}

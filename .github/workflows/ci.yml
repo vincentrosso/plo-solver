@@ -1,0 +1,16 @@
+name: ci
+on: { push: {}, pull_request: {}, workflow_dispatch: {} }
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - run: cargo test --release
+      - run: cargo build --release
+      - name: Solve the examples
+        run: |
+          for f in examples/*.json; do
+            echo "[$(date +%T)] $f"
+            /usr/bin/time -f "%e s, %M KB" timeout 20m target/release/plo solve "$f" -o "${f%.json}.out.json"
+          done

@@ -1,0 +1,5 @@
+{
+  "cards": 5, "board": "Ks8h7d3c2s", "pot": 100, "stack": 300,
+  "oop": "30%", "ip": "30%", "max_hands": 20000,
+  "iterations": 200, "target": 0.5
+}
