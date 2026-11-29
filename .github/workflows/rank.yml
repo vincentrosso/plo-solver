@@ -1,6 +1,6 @@
 name: rank
 # Rebuilds the preflop ranking tables; download the artifact and commit it to data/.
-on: { workflow_dispatch: {}, push: { branches: [build-rank] } }
+on: { workflow_dispatch: {} }
 jobs:
   rank:
     runs-on: ubuntu-latest
